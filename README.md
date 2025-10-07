@@ -1,6 +1,6 @@
 # 🌿 VimeSearch — VimeWorld Player Stats Viewer
 
-**VimeSearch** — это современный веб-приложение для поиска и просмотра статистики игроков Minecraft сервера [VimeWorld](https://vimeworld.com) через его публичное API.  
+**VimeSearch** — это современное веб-приложение для поиска и просмотра статистики игроков Minecraft сервера [VimeWorld](https://vimeworld.com) через его публичное API.  
 
 ![VimeSearch Preview](public/vw-logo.png)
 
